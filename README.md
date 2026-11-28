@@ -33,4 +33,10 @@ The ITS (Individual Tech Seal) revolutionizes digital art by creating an **encry
 2.  **Ownership Transfer:** When the NFT is sold, a unique `View Key` is transferred to the buyer, allowing them to decrypt and view the artwork.
 3.  **Provenance:** Every view, transfer, and attempted theft is permanently logged in the ITS Audit Trail.
 
-*This is not just a speculative link. It is the artwork itself.*
+## Creative Sanctuaries (Physical Privacy)
+
+Digital art is not the only thing that needs protection. In the 6G era, physical workspaces, exhibitions, and performances can be sensed, tracked, and analyzed by unauthorized networks. 
+
+Physical artists can declare their workspaces as **"Do-Not-Sense Zones"** using the [Do-Not-Sense Mesh (DNS-Mesh)](https://github.com/its-tgo-collective/do-not-sense-mesh). By utilizing the TGO's "Creative Sanctuary Certificates," artists can ensure their physical privacy is protected during the creative process, mirroring the digital protection of their `.seal`-encrypted artworks.
+
+*This is not just a speculative link. It is the artwork itself, protected in both the digital and physical realms.*
