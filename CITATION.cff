@@ -8,3 +8,13 @@ doi: "10.5281/zenodo.24093654"
 date-released: "2026-11-11"
 license: CC0-1.0
 repository-code: "https://github.com/its-tgo-collective/its-art-and-nft-protocol"
+references:
+  - type: software
+    title: "Individual Tech Seal (ITS) Framework"
+    doi: "10.5281/zenodo.24055640"
+  - type: software
+    title: "TGO Framework"
+    doi: "10.5281/zenodo.24056813"
+  - type: software
+    title: "Do-Not-Sense Mesh (DNS-Mesh)"
+    doi: "10.5281/zenodo.24660460"
