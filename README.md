@@ -1,5 +1,4 @@
 # ITS Art & NFT Protocol
-
 **True Digital Ownership for Artists and Creators**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24093654.svg)](https://doi.org/10.5281/zenodo.24093654)
@@ -37,6 +36,14 @@ The ITS (Individual Tech Seal) revolutionizes digital art by creating an **encry
 
 Digital art is not the only thing that needs protection. In the 6G era, physical workspaces, exhibitions, and performances can be sensed, tracked, and analyzed by unauthorized networks. 
 
-Physical artists can declare their workspaces as **"Do-Not-Sense Zones"** using the [Do-Not-Sense Mesh (DNS-Mesh)](https://github.com/its-tgo-collective/do-not-sense-mesh). By utilizing the TGO's "Creative Sanctuary Certificates," artists can ensure their physical privacy is protected during the creative process, mirroring the digital protection of their `.seal`-encrypted artworks.
+Physical artists can declare their workspaces as **"Do-Not-Sense Zones"** using the [Do-Not-Sense Mesh (Concept DOI: 10.5281/zenodo.24660460)](https://doi.org/10.5281/zenodo.24660460). By utilizing the TGO's "Creative Sanctuary Certificates," artists can ensure their physical privacy is protected during the creative process, mirroring the digital protection of their `.seal`-encrypted artworks.
+
+## Ecosystem Integration
+
+This protocol is not a standalone tool. It is the application layer for a broader ecosystem:
+
+*   **[ITS Framework (Concept DOI: 10.5281/zenodo.24055640)](https://doi.org/10.5281/zenodo.24055640):** Provides the cryptographic `Aura` and the hardware-enforced `Z6 Vector` that protect the artwork.
+*   **[TGO Framework (Concept DOI: 10.5281/zenodo.24056813)](https://doi.org/10.5281/zenodo.24056813):** Acts as the institutional guardian that enforces the rules, manages the Authorized Sensing Registry, and issues "Creative Sanctuary Certificates".
+*   **[Do-Not-Sense Mesh (Concept DOI: 10.5281/zenodo.24660460)](https://doi.org/10.5281/zenodo.24660460):** Provides physical privacy against unauthorized 6G ISAC sensing.
 
 *This is not just a speculative link. It is the artwork itself, protected in both the digital and physical realms.*
