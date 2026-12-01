@@ -11,6 +11,12 @@ Unlike standard NFTs (ERC-721) that store a URL, the ITS Art Protocol stores the
 *   The resulting ciphertext is stored on the Storage Chain.
 *   The NFT contains the hash of the ciphertext and the Z6 Capability Vector rules.
 
+### 2.1.1 Royalty & Investment Logic (The IIS Standard)
+The NFT royalty engine does not use traditional, exploitative market mechanics. It strictly follows the **ITS Investment & Royalty Specification (IIS)** defined in the ITS repository.
+*   **Early Adopter Reward:** The first 100 minters receive a 2.0x royalty multiplier, the next 1000 a 1.5x multiplier. This rewards early risk-takers independent of investment size.
+*   **No Monopolies:** No single wallet can hold more than 50% of the royalty tokens. 
+*   **No Referral Fees:** The smart contracts prohibit any form of affiliate marketing. Collectors invest because they believe in the art, not because someone is paid to shill the token.
+
 ### 2.2 The View Key (Ownership Transfer)
 To view the artwork, the owner requires a `ViewKey`. This key is mathematically derived from the Artist's Biography Fragment and the specific NFT ID. 
 *   At minting, the Artist holds the master key.
