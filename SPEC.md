@@ -39,3 +39,8 @@ Any attempt to brute-force the `ViewKey` or intercept the decryption process tri
 *   **Hardware:** ARM TrustZone / Secure Enclave for key storage.
 *   **Smart Contracts:** Solidity (ERC-721 compatible with custom metadata extension).
 *   **Storage:** IPFS / Arweave (Encrypted blobs).
+
+## 4. The Creator Tipping Point (Pre-Migration Art)
+Artists who mint traditional NFTs (links) are holding a dying asset. 
+*   **The Shift:** The ITS Art Protocol announces a "Hard Fork of Art". After the deadline, only `.seal`-encrypted NFTs will be recognized by the TGO gallery and the NFO validation.
+*   **The First Mover Bonus:** The first 10,000 artworks migrated to `.seal` receive a permanent "Genesis Artifact" status. Their royalties (via IIS) are boosted by 2.0x for life. Those who wait mint into a world where their art is instantly scraped by AI.
