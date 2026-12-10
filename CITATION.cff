@@ -18,3 +18,6 @@ references:
   - type: software
     title: "Do-Not-Sense Mesh (DNS-Mesh)"
     doi: "10.5281/zenodo.24660460"
+  - type: software
+    title: "Neutral Federated Oracle (NFO)"
+    doi: "10.5281/zenodo.24698749"
