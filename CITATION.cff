@@ -1,11 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this protocol for your art, please cite it as below."
 title: "ITS Art & NFT Protocol"
+type: software
 authors:
   - name: "The ITS-TGO Collective"
-version: 1.1.0
+version: 1.2.0
 doi: "10.5281/zenodo.24093654"
-date-released: "2026-11-11"
+date-released: "2026-12-20"
 license: CC0-1.0
 repository-code: "https://github.com/its-tgo-collective/its-art-and-nft-protocol"
 references:
