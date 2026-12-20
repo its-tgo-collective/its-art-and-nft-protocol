@@ -47,3 +47,13 @@ This protocol is not a standalone tool. It is the application layer for a broade
 *   **[Do-Not-Sense Mesh (Concept DOI: 10.5281/zenodo.24660460)](https://doi.org/10.5281/zenodo.24660460):** Provides physical privacy against unauthorized 6G ISAC sensing.
 
 *This is not just a speculative link. It is the artwork itself, protected in both the digital and physical realms.*
+
+## License
+
+- Concept and philosophical texts (e.g. MANIFESTO.md, ECOSYSTEM_MAP.md): CC0-1.0
+- Specifications, reference implementations, contracts, .seal and Z6 definitions:
+  ITS Public License v1.2.0 (see LICENSE.md)
+- Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no
+  trademark license granted
+
+See NOTICE.md for licensor identification, Core Intent, and contract addresses.
