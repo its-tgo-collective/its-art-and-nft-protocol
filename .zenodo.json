@@ -1,8 +1,10 @@
 {
   "title": "ITS Art & NFT Protocol",
+  "description": "Encrypted on-chain art protocol using Aura-bound View Keys, Z6 anti-scraping enforcement, Creative Sanctuaries (Do-Not-Sense Zones), and Stable Accounting Unit (SAU) commercial usage settlement. Concept and philosophical texts are released under CC0-1.0; specifications, reference implementations, contracts, and .seal/Z6 definitions are released under the ITS Public License v1.2.0 (see LICENSE.md and NOTICE.md).",
   "upload_type": "software",
-  "version": "1.1.0",
-  "publication_date": "2026-11-11",
+  "version": "1.2.0",
+  "publication_date": "2026-12-20",
+  "language": "eng",
   "license": "CC0-1.0",
   "access_right": "open",
   "creators": [
@@ -13,7 +15,9 @@
     "Digital Art",
     "Cryptography",
     "AI-Scraping",
-    "Blockchain"
+    "Blockchain",
+    "stable-accounting-unit",
+    "do-not-sense"
   ],
   "related_identifiers": [
     {
@@ -30,10 +34,16 @@
       "identifier": "10.5281/zenodo.24660460",
       "relation": "isSupplementedBy",
       "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24698749",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
     }
   ],
   "communities": [
     { "identifier": "its-collective" }
   ],
-  "grants": []
+  "grants": [],
+  "notes": "Concept and philosophical texts: CC0-1.0. Specifications, reference implementations, contracts, and .seal/Z6 definitions: ITS Public License v1.2.0 (see LICENSE.md and NOTICE.md). Names ITS, TGO, Aura, Z6 are reserved trademarks."
 }
