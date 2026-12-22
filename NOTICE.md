@@ -7,6 +7,11 @@ This product is licensed under the ITS Public License v1.2.0 (see LICENSE.md)
 for specifications, reference implementations, contracts, and .seal/Z6
 definitions. Concept and philosophical texts are released under CC0-1.0.
 
+## Record Identifiers
+
+- Version DOI (v1.2.0): 10.5281/zenodo.25455347
+- Concept DOI: 10.5281/zenodo.24093654
+- 
 ## 1. Licensor and legal identification (to be completed)
 
 - Original Creator: <name>
