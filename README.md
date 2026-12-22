@@ -2,7 +2,8 @@
 
 **True Digital Ownership for Artists and Creators**
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24093654-blue)](https://doi.org/10.5281/zenodo.24093654)
+[![Version DOI](https://img.shields.io/badge/Version%20DOI-10.5281%2Fzenodo.25455347-blue)](https://doi.org/10.5281/zenodo.25455347)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24093654-lightgrey)](https://doi.org/10.5281/zenodo.24093654)
 
 Status: Release v1.2.0  
 License for Concept Text: CC0 1.0 Universal (Public Domain)  
@@ -55,3 +56,12 @@ This is not just a speculative link. It is the artwork itself, protected in both
 - Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no trademark license granted
 
 See NOTICE.md for licensor identification, Core Intent, and contract addresses.
+
+## Resources
+
+- ITS Art & NFT Protocol v1.2.0 (Version DOI): [10.5281/zenodo.25455347](https://doi.org/10.5281/zenodo.25455347)
+- ITS Art & NFT Protocol Concept (Concept DOI, always latest): [10.5281/zenodo.24093654](https://doi.org/10.5281/zenodo.24093654)
+- Individual Tech Seal (ITS): [10.5281/zenodo.24055640](https://doi.org/10.5281/zenodo.24055640)
+- TGO Framework: [10.5281/zenodo.24056813](https://doi.org/10.5281/zenodo.24056813)
+- DNS-Mesh: [10.5281/zenodo.24660460](https://doi.org/10.5281/zenodo.24660460)
+- NFO: [10.5281/zenodo.24698749](https://doi.org/10.5281/zenodo.24698749)
