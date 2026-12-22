@@ -11,7 +11,7 @@ definitions. Concept and philosophical texts are released under CC0-1.0.
 
 - Version DOI (v1.2.0): 10.5281/zenodo.25455347
 - Concept DOI: 10.5281/zenodo.24093654
-- 
+
 ## 1. Licensor and legal identification (to be completed)
 
 - Original Creator: <name>
