@@ -70,3 +70,12 @@ Commercial display, reproduction, derivative generation, and AI-style usage outs
 - Usage Attestations are measured by NFO inside ESCP containment without exposing the raw artwork or model weights.
 - Royalties are split automatically to the Aura-bound Original Creator, contributors, and treasury according to the configured split (bps).
 - View Keys and Aura remain non-transferable; ownership of an NFT transfers neither the Core Intent nor the creator's Aura.
+
+### 5.1 Provenance Token Integration
+
+Every export or derivative event may emit a ProvenanceToken and
+UsageMarker under the provenance registry flow. The standalone
+implementation (`../individual-tech-seal-and-framework/prototypes/seal-provenance-token/`)
+produces PQC-encrypted logs and a Merkle root for later Storage-Chain
+anchoring. Public registry entries require Multi-Eye Phase 4
+confirmation and are not issued by the prototype.
