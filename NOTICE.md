@@ -55,3 +55,8 @@ Disclaimer: This NOTICE file is for attribution and transparency purposes only.
 It is a dynamic ledger monitored by the Z5 and Z7 Vectors. It is not a license
 and does not modify, extend, or supersede the terms of the LICENSE file. The Z6
 Vector enforces penalties for malicious attribution removal.
+
+## Provenance References
+
+- Process spec: ../individual-tech-seal-and-framework/PROVENANCE_ATTESTATION_AND_PUBLIC_REGISTRY_SPEC.md
+- Standalone prototype: ../individual-tech-seal-and-framework/prototypes/seal-provenance-token/
