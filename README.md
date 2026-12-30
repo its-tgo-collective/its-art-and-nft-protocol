@@ -31,6 +31,11 @@ The ITS (Individual Tech Seal) revolutionizes digital art by creating an **encry
 1. **Minting:** The artist encrypts the work with their Biography Fragment. The encrypted payload is uploaded to the Storage Chain.
 2. **Ownership Transfer:** When the NFT is sold, a unique `View Key` is transferred to the buyer, allowing them to decrypt and view the artwork.
 3. **Provenance:** Every view, transfer, and attempted theft is permanently logged in the ITS Audit Trail.
+4. **Provenance & Usage Markers:** Exports and derivatives can carry a
+   signed ProvenanceToken and UsageMarker (see
+   `../individual-tech-seal-and-framework/prototypes/seal-provenance-token/`).
+   The standalone prototype produces PQC-encrypted logs and a Merkle root
+   that can later be anchored on the Storage Chain via NFO.
 
 ## Creative Sanctuaries (Physical Privacy)
 
